@@ -25,3 +25,4 @@ An HTML tag is the markup itself, while an HTML element is the complete structur
 Void Elements
 <img>
 src attribute is used to specify the location for that image.
+
